@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DesiGo - Smart Travel Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-plane-departure"></i>
+                <span>DesiGo</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-page="home">Home</a>
+                <a href="#" class="nav-link" data-page="about">About</a>
+                <a href="#" class="nav-link" data-page="contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="page-section active" id="home-section">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">DesiGo</span>
+                        <br>Your Smart Travel Companion
+                    </h1>
+                    <p class="hero-subtitle">
+                        Discover the best travel routes across India with real-time pricing, 
+                        instant booking, and personalized recommendations.
+                    </p>
+                </div>
+
+                <!-- Search Section -->
+                <div class="search-container">
+                    <div class="search-header">
+                        <h2>Find Your Perfect Journey</h2>
+                        <p>Compare flights, trains, buses, cars, and metro in one place</p>
+                    </div>
+                    
+                    <div class="search-form">
+                        <div class="input-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-map-marker-alt input-icon"></i>
+                                <select id="source" class="search-input">
+                                    <option value="">From where?</option>
+                                </select>
+                            </div>
+                            
+                            <div class="swap-button" id="swapBtn">
+                                <i class="fas fa-exchange-alt"></i>
+                            </div>
+                            
+                            <div class="input-wrapper">
+                                <i class="fas fa-location-dot input-icon"></i>
+                                <select id="destination" class="search-input">
+                                    <option value="">To where?</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <button id="searchBtn" class="search-button">
+                            <i class="fas fa-search"></i>
+                            <span>Search Routes</span>
+                            <div class="button-overlay"></div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+            <div class="container">
+                <div id="results" class="results-grid"></div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Why Choose DesiGo?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Lightning Fast</h3>
+                        <p>Get instant results and book tickets in seconds with our advanced search algorithm</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Secure Booking</h3>
+                        <p>Your payments and data are completely secure with bank-level encryption</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Round-the-clock customer support for your journey with live chat assistance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- About Section -->
+    <section class="page-section about-page" id="about-section">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">About DesiGo</h1>
+                <p class="page-subtitle">Revolutionizing travel booking across India with smart technology and seamless experiences</p>
+            </div>
+            
+            <div class="content-section">
+                <h3>Our Mission</h3>
+                <p>At DesiGo, we believe travel should be simple, affordable, and accessible to everyone. We've built a comprehensive platform that brings together all major transport options in India - from flights and trains to buses, cars, and metro services - making it easier than ever to plan your perfect journey.</p>
+                
+                <h3>What We Offer</h3>
+                <p>Our platform provides real-time comparison of prices, timings, and availability across multiple transport modes. Whether you're planning a business trip, family vacation, or daily commute, we help you make informed decisions by presenting all available options in one place.</p>
+                
+                <h3>Smart Features</h3>
+                <p>DesiGo leverages advanced algorithms to provide personalized recommendations based on your preferences, budget, and travel patterns. Our intelligent chatbot can answer questions about routes, distances, and provide local travel guidance for destinations across India.</p>
+                
+                <h3>Why Choose Us</h3>
+                <p>With partnerships across major travel operators, we ensure you get the best deals and most reliable booking experience. Our platform is designed with user experience in mind, offering a clean, intuitive interface that works seamlessly across all devices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="page-section contact-page" id="contact-section">
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">We're here to help you with your travel needs. Reach out to us anytime!</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>+91 1800-123-4567</p>
+                    <p>Available 24/7 for support</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>support@desigo.com</p>
+                    <p>We'll respond within 2 hours</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p>DesiGo Headquarters<br>
+                    123 Tech Park, Bangalore<br>
+                    Karnataka, India - 560001</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Live Chat</h3>
+                    <p>Chat with our travel experts</p>
+                    <p>Click the chat icon below!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot -->
+    <div class="chatbot">
+        <button id="chatBtn" class="chat-toggle">
+            <i class="fas fa-comments"></i>
+            <span class="chat-notification">1</span>
+        </button>
+        
+        <div id="chatWindow" class="chat-window">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div>
+                        <h4>Travel Assistant</h4>
+                        <span class="status">Online</span>
+                    </div>
+                </div>
+                <button id="closeChat" class="close-chat">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chat-body" id="chatBody">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>👋 Hi! I'm your DesiGo travel buddy. Ask me about:
+• Distance between cities
+• Travel routes & options  
+• Local attractions & guides
+• Booking assistance
+• Travel tips & advice
+
+Type 'help' for more options!</p>
+                        <span class="message-time">Now</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <input type="text" id="chatInput" placeholder="Ask about distances, routes, or places..." autocomplete="off">
+                <button id="sendBtn" class="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Finding best routes for you...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
